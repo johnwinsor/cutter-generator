@@ -1,0 +1,10 @@
+[project]
+name = "cutter-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "csan>=0.4.2",
+    "streamlit>=1.55.0",
+]
